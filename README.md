@@ -4,11 +4,13 @@ A conversational AI system designed for the real estate domain using **Google Di
 
 
 
-Group Project — ADTA/DAST 5770 | Fall 2025 | Group 5
+Group Project-ADTA/DAST 5770 | Fall 2025 | Group 5
+
 Team Members:
-Ramzy Idris
-Otto Prado
-Diana Chubb
+
+*Ramzy Idris
+*Otto Prado
+*Diana Chubb
 
 
 
